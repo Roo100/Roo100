@@ -14,34 +14,52 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-# RavenO'Joy Leigertrwood
+# RavenO'Joy Leigertwood
 
-Justice policy researcher | Data visualization & public safety analysis | System-impacted scholar
+**Justice Policy Researcher | Public Safety Data Visualization | System-Impacted Scholar**
 
-I am a John Jay College graduate student focused on mass incarceration, public safety, racial equity, prison oversight, and evidence-based criminal legal reform. My public work combines policy research, spatial analysis, public datasets, and accessible data visualization.
+I am a John Jay College graduate student whose work focuses on mass incarceration, public safety, racial equity, prison oversight, and evidence-based criminal legal reform. My public projects use open data, spatial analysis, and accessible visualization to examine how harm and public safety resources are distributed across communities.
 
-## Featured Work
+## Featured Portfolio Projects
 
-### Visualizing Uneven Public Safety: NYC Shooting Redistribution Dashboard
-Interactive dashboard analyzing shooting redistribution across New York City Neighborhood Tabulation Areas from 2016–2025.
+### 1. NYC Shooting Redistribution Map
+Interactive public safety dashboard analyzing shooting redistribution across New York City neighborhoods from 2016–2025.
 
-- Uses NYPD Shooting Incident Data, NYC Open Data
-- Compares baseline and comparison years
-- Includes borough and category filters
-- Adds neighborhood race/ethnicity and employment context
-- Includes caution that demographic data describe neighborhood population context, not victim/offender characteristics
+**Tools:** NYC Open Data, ArcGIS Pro, HTML/CSS/JavaScript, Chart.js  
+**Focus:** neighborhood-level shooting trends, public safety equity, demographic context  
+**Repository:** [nyc-shootings-map](https://github.com/Roo100/nyc-shootings-map)
 
-Repository: [add link here]
+### 2. NYC Youth Asthma Map
+Public health visualization examining youth asthma patterns across New York City neighborhoods.
 
-## Skills and Tools
+**Tools:** HTML/CSS, public health data, mapping  
+**Focus:** neighborhood health disparities and environmental context  
+**Repository:** [NYC-Youth-Asthma-](https://github.com/Roo100/NYC-Youth-Asthma-)
 
-- Research & policy analysis
+### 3. NYC Political Demographic Map
+Interactive demographic and political geography map focused on New York City.
+
+**Tools:** HTML/CSS, demographic data, mapping  
+**Focus:** political geography, neighborhood demographics, public-facing visualization  
+**Repository:** [NYC-political-demographic-map](https://github.com/Roo100/NYC-political-demographic-map)
+
+### 4. European Crime and Prison Indicators Map
+Comparative visualization of European crime and prison indicators using Eurostat data.
+
+**Tools:** Eurostat data, HTML/CSS, mapping  
+**Focus:** comparative criminal justice, European crime trends, prison indicators  
+**Repository:** [eurostat-crime-prison-indicators-map](https://github.com/Roo100/eurostat-crime-prison-indicators-map)
+
+## Skills Demonstrated
+
 - Public data analysis
 - ArcGIS and spatial analysis
+- Crime mapping and public safety visualization
+- Dashboard planning and interpretation
 - Microsoft Excel and SPSS
-- Dashboard planning and visualization
 - Basic HTML/CSS/JavaScript syntax exposure
+- Responsible demographic-data framing
 
 ## Current Focus
 
-I am developing public-facing research and visualization projects on uneven public safety, neighborhood exposure to violence, prison oversight, and criminal legal reform.
+I am building public-facing research and visualization projects that examine uneven public safety, neighborhood exposure to violence, public health disparities, prison oversight, and racial equity.
